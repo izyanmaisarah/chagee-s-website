@@ -1,3 +1,4 @@
+
 /* =========================================
    CHAGEE MALAYSIA
    GLOBAL STORES PAGE
@@ -58,11 +59,13 @@
     content: "";
     position: absolute;
     inset: 0;
+
     background: linear-gradient(
         to top,
         rgba(0, 0, 0, 0.35),
         transparent 45%
     );
+
     pointer-events: none;
 }
 
@@ -211,6 +214,7 @@
     font-size: 18px;
     font-weight: 400;
     cursor: pointer;
+
     transition:
         background 0.3s ease,
         color 0.3s ease,
@@ -239,7 +243,7 @@
    NEARBY STORES TITLE
 ========================================= */
 
-.nearby-heading {
+.store-directory .nearby-heading {
     margin: 0 0 25px;
     padding: 0;
     color: #606060;
@@ -247,6 +251,11 @@
     font-weight: 700;
     line-height: 1.4;
     text-align: left;
+    text-transform: lowercase;
+}
+
+.store-directory .nearby-heading::first-letter {
+    text-transform: uppercase;
 }
 
 
@@ -321,6 +330,7 @@
     border: 1px solid #dedede;
     border-radius: 0;
     background: #ffffff;
+
     transition:
         border-color 0.3s ease,
         box-shadow 0.3s ease,
@@ -396,6 +406,7 @@
     line-height: 1.5;
     text-decoration: none;
     cursor: pointer;
+
     transition:
         color 0.25s ease,
         border-color 0.25s ease;
@@ -589,6 +600,7 @@
     visibility: hidden;
     pointer-events: none;
     transform: translateY(10px);
+
     transition:
         opacity 0.3s ease,
         visibility 0.3s ease,
@@ -794,7 +806,7 @@
         font-size: 16px;
     }
 
-    .nearby-heading {
+    .store-directory .nearby-heading {
         font-size: 20px;
     }
 
@@ -894,7 +906,7 @@
         font-size: 15px;
     }
 
-    .nearby-heading {
+    .store-directory .nearby-heading {
         margin-bottom: 18px;
         font-size: 18px;
     }
