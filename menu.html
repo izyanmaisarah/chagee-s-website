@@ -1,0 +1,1726 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>CHAGEE - Our Menu</title>
+
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/menu.css">
+
+    <script src="scripts/shared.js" defer></script>
+</head>
+
+<body id="top">
+
+    <!-- ================= NAVIGATION ================= -->
+
+    <header id="header">
+
+        <div class="nav-wrap">
+
+            <a class="logo" href="index.html">
+
+                <img src="images/logo black.png" alt="CHAGEE">
+
+                <img class="white-logo"
+                     src="images/logo white.png" alt="">
+
+            </a>
+
+            <nav>
+
+                <!-- ABOUT US -->
+
+                <div class="nav-item">
+
+                    <a href="aboutus.html">ABOUT US</a>
+
+                    <div class="dropdown">
+
+                        <div class="sub">
+
+                            <a href="aboutus.html">INTRODUCTION</a>
+
+                            <a href="history.html">HISTORY</a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- MENU -->
+
+                <div class="nav-item">
+
+                    <a href="menu.html">MENU</a>
+
+                    <div class="dropdown">
+
+                        <div class="sub">
+
+                            <a href="menu.html#milk-tea">
+                                MILK TEA SERIES
+                            </a>
+
+                            <a href="menu.html#brew-tea">
+                                BREW TEA SERIES
+                            </a>
+
+                            <a href="menu.html#fruit-tea">
+                                FRUIT TEA SERIES
+                            </a>
+
+                            <a href="menu.html#tea-latte">
+                                TEASPRESSO · TEA LATTE
+                            </a>
+
+                            <a href="menu.html#oriental-tea">
+                                ICED ORIENTAL TEA
+                            </a>
+
+                            <a href="menu.html#tea-frappe">
+                                TEASPRESSO · TEA FRAPPÉ
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- GLOBAL STORES -->
+
+                <div class="nav-item">
+
+                    <a href="global-stores.html">
+                        GLOBAL STORES
+                    </a>
+
+                </div>
+
+
+                <!-- HALAL -->
+
+                <div class="nav-item">
+
+                    <a href="halal.html">
+                        HALAL
+                    </a>
+
+                </div>
+
+
+                <!-- GET IN TOUCH -->
+
+                <div class="nav-item">
+
+                    <a href="get-in-touch.html">
+                        GET IN TOUCH
+                    </a>
+
+                </div>
+
+            </nav>
+
+        </div>
+
+    </header>
+
+
+    <!-- ================= HERO BANNER ================= -->
+
+    <section class="menu-hero">
+
+        <img src="images/menu-banner.jpeg" alt="Tea Leaves">
+
+        <div class="hero-content">
+
+            <h1>OUR MENU</h1>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= MENU SECTION ================= -->
+
+    <main class="menu-section" id="menuSection">
+
+        <div class="menu-container">
+
+
+            <!-- ================= LEFT SIDEBAR ================= -->
+
+            <aside class="tea-sidebar">
+
+                <h2>Tea Series</h2>
+
+                <div class="tea-navigation">
+
+                    <button class="tea-link active"
+                            data-series="milk-tea">
+                        Milk Tea Series
+                    </button>
+
+                    <button class="tea-link"
+                            data-series="brew-tea">
+                        Brew Tea Series
+                    </button>
+
+                    <button class="tea-link"
+                            data-series="fruit-tea">
+                        Fruit Tea series
+                    </button>
+
+                    <button class="tea-link"
+                            data-series="tea-latte">
+                        Teaspresso · Tea Latte
+                    </button>
+
+                    <button class="tea-link"
+                            data-series="oriental-tea">
+                        Iced Oriental Tea
+                    </button>
+
+                    <button class="tea-link"
+                            data-series="tea-frappe">
+                        Teaspresso · Tea Frappé
+                    </button>
+
+                </div>
+
+            </aside>
+
+
+            <!-- ================= RIGHT CONTENT ================= -->
+
+            <div class="menu-content">
+
+                <div id="categoryView">
+
+
+                    <!-- MILK TEA SERIES -->
+
+                    <section class="series-card" id="milk-tea">
+
+                        <img src="images/milk-tea-series.png"
+                             alt="Milk Tea Series">
+
+                        <h3>Milk Tea Series</h3>
+
+                        <div class="series-bottom">
+
+                            <button class="explore-btn"
+                                    onclick="showProducts('milk-tea')">
+                                Explore
+                            </button>
+
+                            <p>
+                                Brewed with whole tea leaves and quality milk,
+                                our milk tea offers a refreshing, light
+                                indulgence with balanced flavour.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- BREW TEA SERIES -->
+
+                    <section class="series-card" id="brew-tea">
+
+                        <img src="images/brew-tea-series.png"
+                             alt="Brew Tea Series">
+
+                        <h3>Brew Tea Series</h3>
+
+                        <div class="series-bottom">
+
+                            <button class="explore-btn"
+                                    onclick="showProducts('brew-tea')">
+                                Explore
+                            </button>
+
+                            <p>
+                                Freshly brewed tea made from original tea
+                                leaves, offering an aromatic fragrance
+                                and memorable aftertaste.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- FRUIT TEA SERIES -->
+
+                    <section class="series-card" id="fruit-tea">
+
+                        <img src="images/fruit-tea-series.png"
+                             alt="Fruit Tea Series">
+
+                        <h3>Fruit Tea series</h3>
+
+                        <div class="series-bottom">
+
+                            <button class="explore-btn"
+                                    onclick="showProducts('fruit-tea')">
+                                Explore
+                            </button>
+
+                            <p>
+                                An invigorating and refreshing drink created
+                                from the delightful pairing of fruit
+                                with freshly brewed tea.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- TEASPRESSO TEA LATTE -->
+
+                    <section class="series-card" id="tea-latte">
+
+                        <img src="images/tea-latte-series.png"
+                             alt="Tea Latte Series">
+
+                        <h3>Teaspresso · Tea Latte</h3>
+
+                        <div class="series-bottom">
+
+                            <button class="explore-btn"
+                                    onclick="showProducts('tea-latte')">
+                                Explore
+                            </button>
+
+                            <p>
+                                A smooth combination of aromatic tea
+                                and creamy milk.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- ICED ORIENTAL TEA -->
+
+                    <section class="series-card" id="oriental-tea">
+
+                        <img src="images/oriental-tea-series.png"
+                             alt="Iced Oriental Tea">
+
+                        <h3>Iced Oriental Tea</h3>
+
+                        <div class="series-bottom">
+
+                            <button class="explore-btn"
+                                    onclick="showProducts('oriental-tea')">
+                                Explore
+                            </button>
+
+                            <p>
+                                Discover the refreshing taste
+                                of traditional oriental tea.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+
+                    <!-- TEASPRESSO TEA FRAPPE -->
+
+                    <section class="series-card" id="tea-frappe">
+
+                        <img src="images/tea-frappe-series.png"
+                             alt="Tea Frappe Series">
+
+                        <h3>Teaspresso · Tea Frappé</h3>
+
+                        <div class="series-bottom">
+
+                            <button class="explore-btn"
+                                    onclick="showProducts('tea-frappe')">
+                                Explore
+                            </button>
+
+                            <p>
+                                A refreshing frozen tea experience
+                                with a smooth and delicate texture.
+                            </p>
+
+                        </div>
+
+                    </section>
+
+                </div>
+
+
+                <!-- ================= PRODUCT DETAILS ================= -->
+
+                <div id="productView" hidden>
+
+                    <div id="productList"></div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="footer">
+
+        <div class="footer-main">
+
+
+            <!-- ABOUT US -->
+
+            <div>
+
+                <h3>
+                    <a href="aboutus.html">ABOUT US</a>
+                </h3>
+
+                <a href="aboutus.html">INTRODUCTION</a>
+
+                <a href="history.html">HISTORY</a>
+
+            
+
+            </div>
+
+
+            <!-- MENU -->
+
+            <div>
+
+                <h3>
+                    <a href="menu.html">MENU</a>
+                </h3>
+
+                <a href="menu.html#milk-tea">
+                    MILK TEA SERIES
+                </a>
+
+                <a href="menu.html#brew-tea">
+                    BREW TEA SERIES
+                </a>
+
+                <a href="menu.html#fruit-tea">
+                    FRUIT TEA SERIES
+                </a>
+
+                <a href="menu.html#tea-latte">
+                    TEASPRESSO · TEA LATTE
+                </a>
+
+                <a href="menu.html#oriental-tea">
+                    ICED ORIENTAL TEA
+                </a>
+
+                <a href="menu.html#tea-frappe">
+                    TEASPRESSO · TEA FRAPPÉ
+                </a>
+
+            </div>
+
+
+            <!-- GLOBAL STORES -->
+
+            <h3>
+                <a href="global-stores.html">
+                    GLOBAL STORES
+                </a>
+            </h3>
+
+
+            <!-- HALAL -->
+
+            <h3>
+                <a href="halal.html">
+                    HALAL
+                </a>
+            </h3>
+
+
+          
+
+
+            <!-- GET IN TOUCH -->
+
+            <h3>
+                <a href="get-in-touch.html">
+                    GET IN TOUCH
+                </a>
+            </h3>
+
+
+            <!-- SOCIAL MEDIA -->
+
+            <div class="social">
+
+                <a href="https://www.facebook.com/my.chagee"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/fb.png" alt="Facebook">
+
+                </a>
+
+
+                <a href="https://www.instagram.com/my.chagee/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/insta.png" alt="Instagram">
+
+                </a>
+
+
+                <a href="https://www.rednote.com/user/profile/63c35d9f000000002702ae32"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/rednote logo.png"
+                         alt="Xiaohongshu">
+
+                </a>
+
+
+                <a href="https://www.tiktok.com/@my.chagee"
+                   target="_blank"
+                   rel="noopener noreferrer">
+
+                    <img src="images/tt.png" alt="TikTok">
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- ================= FOOTER BOTTOM ================= -->
+
+        <div class="footer-bottom">
+
+            <div class="footer-top-row">
+
+                <a href="index.html">
+                     Malaysia Site
+                </a>
+
+                <span class="copyright">
+                    © CHAGEE Malaysia 2026
+                </span>
+
+            </div>
+
+
+            <!-- WEBSITE INFORMATION -->
+
+            <div class="website-info">
+
+                <p class="website-author">
+                    © Universiti Teknologi MARA (UiTM) Johor
+                </p>
+
+                <div class="website-dates">
+
+                    <span>Create : 10 Dec 2026</span>
+
+                    <span class="date-divider">|</span>
+
+                    <span>Updated : December 2026</span>
+
+                </div>
+
+                <p class="educational-note">
+                    For Educational Purposes Only
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+
+    <!-- ================= BACK BUTTON ================= -->
+
+    <button id="backButton"
+            class="back-button"
+            onclick="showCategories()"
+            aria-label="Back to tea series"
+            hidden>
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="1.5">
+
+            <path d="M9 5L3 11L9 17"/>
+
+            <path d="M3 11H15C22 11 22 21 15 21H10"/>
+
+        </svg>
+
+    </button>
+
+
+    <!-- ================= BACK TO TOP ================= -->
+
+    <button class="back-to-top"
+            id="backToTop"
+            aria-label="Back to top">
+
+        <svg viewBox="0 0 24 24"
+             fill="none"
+             stroke="currentColor"
+             stroke-width="2">
+
+            <path d="M4 15L12 7L20 15"/>
+
+        </svg>
+
+    </button>
+
+
+    <!-- ================= JAVASCRIPT ================= -->
+
+    <script>
+
+        const navbar =
+            document.getElementById("header");
+
+        const menuSection =
+            document.getElementById("menuSection");
+
+        const categoryView =
+            document.getElementById("categoryView");
+
+        const productView =
+            document.getElementById("productView");
+
+        const productList =
+            document.getElementById("productList");
+
+        const backButton =
+            document.getElementById("backButton");
+
+        const backToTop =
+            document.getElementById("backToTop");
+
+        const teaLinks =
+            document.querySelectorAll(".tea-link");
+
+        const seriesCards =
+            document.querySelectorAll(".series-card");
+
+        const dropdownSeriesLinks =
+            document.querySelectorAll(
+                '#header .sub a[href^="menu.html#"], ' +
+                '#footer a[href^="menu.html#"]'
+            );
+
+        const reducedMotion = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        );
+
+        let detailMode = false;
+
+        let currentSeries = "milk-tea";
+
+        let scrollTarget = null;
+
+        let scrollTimer;
+
+
+        // =============================================
+        // PRODUCT DATA
+        // =============================================
+
+        const products = {
+
+
+            // =========================================
+            // 1. MILK TEA SERIES
+            // =========================================
+
+            "milk-tea": [
+
+                {
+                    name: "BO·YA JASMINE GREEN MILK TEA",
+
+                    chinese: "伯牙绝弦",
+
+                    image: "images/boya-jasmine.png",
+
+                    description: `
+                        CHAGEE's iconic bestseller.<br><br>
+
+                        Brewed using original jasmine tea leaves
+                        through a multi-stage scenting process.
+                        Paired with quality dairy, it delivers
+                        a refreshing taste and rich layers of flavour.
+                    `
+                },
+
+                {
+                    name: "WHITE PEACH OOLONG MILK TEA",
+
+                    chinese: "花田乌龙",
+
+                    image: "images/white-peach-oolong.png",
+
+                    description: `
+                        The tea base uses Jin Guan Yin Oolong tea
+                        from Southern Fujian. This blend creates
+                        a rich, mellow oolong tea with peach aroma.
+                        When paired with quality milk, the mouthfeel
+                        is full-bodied with a light fruity sweetness.
+                    `
+                },
+
+                {
+                    name: "DA HONG PAO MILK TEA",
+
+                    chinese: "白雾红尘",
+
+                    image: "images/da-hong-pao.png",
+
+                    description: `
+                        Using quality Da Hong Pao, the tea carries
+                        a strong yet refined lasting fragrance.
+                    `
+                },
+
+                {
+                    name: "TIE GUAN YIN MILK TEA",
+
+                    chinese: "青沫观音",
+
+                    image: "images/tie-guan-yin-milk-tea.png",
+
+                    description: `
+                        Using quality Tie Guan Yin as the tea base,
+                        it carries a refreshing fragrance with a pure
+                        smooth aftertaste with a hint of Orchids.
+                    `
+                },
+
+                {
+                    name: "OSMANTHUS LONG JING MILK TEA",
+
+                    chinese: "金桂龙井",
+
+                    image: "images/osmanthus-long-jing-milk-tea.png",
+
+                    description: `
+                        Originating from Hangzhou, Zhejiang, the tea
+                        has a fresh aroma with the delicate fragrance
+                        of Osmanthus. Every sip carries a lingering
+                        floral sweetness and a lasting, gentle aftertaste.
+                    `
+                },
+
+                {
+                    name: "CAMELLIA OOLONG MILK TEA",
+
+                    chinese: "寻香山茶",
+
+                    image: "images/camellia-oolong-milk-tea.png",
+
+                    description: `
+                        Light Camellia flowers bloom in every mouthful
+                        of milk tea. Fine taste, sweet and comfortable
+                        tea soup in the mouth hovering lingering,
+                        fresh and long-lasting, leaving an endless
+                        aftertaste.
+                    `
+                },
+
+                {
+                    name: "GLUTINOUS GREEN MILK TEA",
+
+                    chinese: "青青糯山",
+
+                    image: "images/glutinous-green-milk-tea.png",
+
+                    description: `
+                        Green tea brewed from a Yunnan plant variety
+                        with a distinctive sticky-rice aroma, blended
+                        with fresh milk for a warm and lingering
+                        aftertaste.
+                    `
+                },
+
+                {
+                    name: "LAPSANG SOUCHONG BLACK MILK TEA",
+
+                    chinese: "金丝小种",
+
+                    image: "images/lapsang-souchong-black-milk-tea.png",
+
+                    description: `
+                        A blend of two iconic black teas from Yunnan
+                        and Fujian province, the tea brings together
+                        the best of both worlds with a robust
+                        sweetness and fruity fragrance.
+                    `
+                }
+
+            ],
+
+
+            // =========================================
+            // 2. BREW TEA SERIES
+            // =========================================
+
+            "brew-tea": [
+
+               
+
+                {
+                    name: "DA HONG PAO TEA",
+
+                    chinese: "酌红袍",
+
+                    image: "images/da-hong-pao-tea.png",
+
+                    description: `
+                        Made from premium Da Hong Pao from Wuyi
+                        Mountain, this tea features a bright amber
+                        color and smooth, mellow taste with a
+                        lingering, refreshing aftertaste.
+                    `
+                },
+
+                {
+                    name: "OSMANTHUS LONG JING TEA",
+
+                    chinese: "醉龙井",
+
+                    image: "images/osmanthus-long-jing-tea.png",
+
+                    description: `
+                        With a hint of sweet nuttiness and fresh
+                        aroma, this tea offers a smooth, refreshing
+                        sip and a delicate aftertaste.
+                    `
+                },
+
+                {
+                    name: "CAMELLIA OOLONG TEA",
+
+                    chinese: "山茶君",
+
+                    image: "images/camellia-oolong-tea.png",
+
+                    description: `
+                        The perfect blend of Camellia flower and
+                        Oolong Tea tones up the richness of Oolong
+                        flavour and comes with a subtle and airy
+                        fresh Camellia flower aftertaste just like
+                        flower blossoms in every sip.
+                    `
+                },
+
+                {
+                    name: "GLUTINOUS GREEN TEA",
+
+                    chinese: "云中绿",
+
+                    image: "images/glutinous-green-tea.png",
+
+                    description: `
+                        Yunnan green tea roasted to bring out its
+                        signature glutinous rice character,
+                        finishing smooth with lasting depth.
+                    `
+                },
+
+                {
+                    name: "TIE GUAN YIN TEA",
+
+                    chinese: "观音韵",
+
+                    image: "images/tie-guan-yin-tea.png",
+
+                    description: `
+                        Made from premium Tie Guan Yin sourced from
+                        Anxi, Fujian, this tea has a sweet, refreshing
+                        taste with a pure aroma and a rich lingering
+                        sweetness. The fragrant Orchid note leaves
+                        a lasting impression.
+                    `
+                }
+
+            ],
+
+
+            // =========================================
+            // 3. FRUIT TEA SERIES
+            // =========================================
+
+            "fruit-tea": [
+
+
+                {
+                    name: "JASMINE LEMON TEA",
+
+                    chinese: "茉莉雪芽柠檬茶",
+
+                    image: "images/jasmine-lemon-tea.png",
+
+                    description: `
+                        Discover the delicate Jasmine tea,
+                        blossoming with flavour and aromatic lemon
+                        for a refreshing tea experience.
+                    `
+                },
+
+                {
+                    name: "CEYLON LEMON BLACK TEA",
+
+                    chinese: "锡兰柠檬茶",
+
+                    image: "images/ceylon-lemon-black-tea.png",
+
+                    description: `
+                        Bright and zesty, the tea blends the bold
+                        richness of premium black tea with the
+                        refreshing tang of lemon. Perfectly balanced
+                        for a vibrant and invigorating sip.
+                    `
+                },
+
+                {
+                    name: "GRAPEFRUIT JASMINE TEA",
+
+                    chinese: "柚念韵",
+
+                    image: "images/grapefruit-jasmine-tea.png",
+
+                    description: `
+                        Made with 100% fresh grapefruits and our
+                        premium Jasmine tea. Experience the exquisite
+                        fusion of citrus freshness and delicate
+                        floral notes, a testament to our commitment
+                        to quality and refinement.
+                    `
+                },
+
+                {
+                    name: "WATERMELON JASMINE TEA",
+
+                    chinese: "西瓜芝芝",
+
+                    image: "images/watermelon-jasmine-tea.png",
+
+                    description: `
+                        Savor the harmony of fresh watermelon,
+                        premium Oolong tea, creamy New Zealand
+                        cream cheese, and delicate kanten balls —
+                        an exquisite fruit slushy to beat the heat.
+                    `
+                },
+
+                {
+                    name: "GLUTINOUS GREEN LEMON TEA",
+
+                    chinese: "糯米香柠檬茶",
+
+                    image: "images/glutinous-green-lemon-tea.png",
+
+                    description: `
+                        Glutinous Lemon Tea blends high-mountain
+                        green tea with glutinous rice notes,
+                        finished with a lemon for a clean,
+                        refreshing taste.
+                    `
+                },
+
+                {
+                    name: "JASMINE PEACH TEA",
+
+                    chinese: "古润茉莉",
+
+                    image: "images/jasmine-peach-tea.png",
+
+                    description: `
+                        A selection of high-quality Jasmine Snow Buds,
+                        paired with secret peach juice. The delicate
+                        aroma of Jasmine and the rich peach flavour
+                        blend together. You will be pleasantly
+                        surprised with each and every sip.
+                    `
+                }
+
+            ],
+
+
+            // =========================================
+            // 4. TEASPRESSO TEA LATTE
+            // =========================================
+
+            "tea-latte": [
+
+                {
+                    name: "DA HONG PAO TEA LATTE",
+
+                    chinese: "大红袍茶拿铁",
+
+                    image: "images/da-hong-pao-tea-latte.png",
+
+                    description: `
+                        Da Hong Pao originates from Fujian, China
+                        and grows on mountainous regions and cliffs.
+                        This environment gives the tea unique
+                        properties, exuding a rich and invigorating
+                        aroma.
+                    `
+                },
+
+                {
+                    name: "LAPSANG SOUCHONG TEA LATTE",
+
+                    chinese: "正山小种茶拿铁",
+
+                    image: "images/lapsang-souchong-tea-latte.png",
+
+                    description: `
+                        The tea is a deep red with the pronounced
+                        fragrance of smoky pine, and a mellow
+                        and refreshing sweetness of longan.
+                    `
+                }
+
+            ],
+
+
+            // =========================================
+            // 5. ICED ORIENTAL TEA
+            // =========================================
+
+            "oriental-tea": [
+
+                {
+                    name: "JASMINE GREEN ICED TEA",
+
+                    chinese: "茉莉雪芽",
+
+                    image: "images/jasmine-green-iced-tea.png",
+
+                    description: `
+                        Crafted with a combination of roasted green
+                        tea and jasmine blossoms, the tea undergoes
+                        a meticulous scenting process with fresh
+                        jasmine buds, is brewed with a special method,
+                        and then allowed to rest so that the floral
+                        fragrance is deeply infused. The result is
+                        a rich jasmine aroma, providing a floral
+                        sweetness that is light and refreshing.
+                    `
+                },
+
+                {
+                    name: "GLUTINOUS GREEN ICED TEA",
+
+                    chinese: "混捻·糯香绿茶",
+
+                    image: "images/glutinous-green-iced-tea.png",
+
+                    description: `
+                        Green tea blended with a Yunnan aromatic
+                        herb, delivering a distinctive glutinous
+                        rice character and a mellow, lingering finish.
+                    `
+                }
+
+            ],
+
+
+            // =========================================
+            // 6. TEASPRESSO TEA FRAPPE
+            // =========================================
+
+            "tea-frappe": [
+
+                {
+                    name: "OREO LAPSANG SOUCHONG TEA FRAPPÉ",
+
+                    chinese: "奥利奥正山小种茶冰川",
+
+                    image: "images/oreo-lapsang-souchong-tea-frappe.png",
+
+                    description: `
+                        The deep, smoky aroma of Lapsang Souchong
+                        is mellowed by a gentle longan-like sweetness,
+                        while crushed Oreo cookies add a playful
+                        crunch and creamy richness to every sip.
+                    `
+                },
+
+                {
+                    name: "CARAMEL DA HONG PAO TEA FRAPPÉ",
+
+                    chinese: "焦糖大红袍茶冰川",
+
+                    image: "images/caramel-da-hong-pao-tea-frappe.png",
+
+                    description: `
+                        Made with Da Hong Pao tea, the frappé
+                        exudes a rich and invigorating aroma.
+                        Topped with caramel sauce and fresh cream,
+                        it is a sweet and refreshing treat.
+                    `
+                }
+
+            ]
+
+        };
+
+
+        // =============================================
+        // ACTIVE SIDEBAR
+        // =============================================
+
+        function setActiveSeries(series) {
+
+            currentSeries = series;
+
+            teaLinks.forEach(link => {
+
+                const active =
+                    link.dataset.series === series;
+
+                link.classList.toggle("active", active);
+
+                if (active) {
+
+                    link.setAttribute(
+                        "aria-current",
+                        "true"
+                    );
+
+                } else {
+
+                    link.removeAttribute(
+                        "aria-current"
+                    );
+
+                }
+
+            });
+
+        }
+
+
+        // =============================================
+        // SMOOTH SCROLL
+        // =============================================
+
+        function smoothScroll(target) {
+
+            if (!target) return;
+
+            target.scrollIntoView({
+
+                behavior: reducedMotion.matches
+                    ? "instant"
+                    : "smooth",
+
+                block: "start"
+
+            });
+
+        }
+
+
+        // =============================================
+        // JUMP TO SERIES
+        // =============================================
+
+        function jumpToSeries(series, updateURL = true) {
+
+            const target =
+                document.getElementById(series);
+
+            if (!target || !products[series]) return;
+
+            detailMode = false;
+
+            categoryView.hidden = false;
+
+            productView.hidden = true;
+
+            backButton.hidden = true;
+
+            menuSection.classList.remove("detail-mode");
+
+            setActiveSeries(series);
+
+            target.classList.add("revealed");
+
+
+            // UPDATE WEBSITE URL
+
+            if (updateURL) {
+
+                const url =
+                    new URL(window.location.href);
+
+                url.searchParams.delete("series");
+
+                url.hash = series;
+
+                if (url.href !== window.location.href) {
+
+                    history.pushState({}, "", url);
+
+                }
+
+            }
+
+
+            // LOCK ACTIVE SIDEBAR DURING SCROLL
+
+            scrollTarget = series;
+
+            clearTimeout(scrollTimer);
+
+            requestAnimationFrame(() => {
+
+                smoothScroll(target);
+
+            });
+
+            scrollTimer = setTimeout(() => {
+
+                scrollTarget = null;
+
+                handleScroll();
+
+            }, 1600);
+
+        }
+
+
+        // =============================================
+        // NAVIGATION AND FOOTER CLICK
+        // =============================================
+
+        dropdownSeriesLinks.forEach(link => {
+
+            link.addEventListener("click", event => {
+
+                if (
+
+                    event.ctrlKey ||
+                    event.metaKey ||
+                    event.shiftKey ||
+                    event.altKey
+
+                ) return;
+
+                event.preventDefault();
+
+                const series =
+                    link.hash.substring(1);
+
+                jumpToSeries(series);
+
+                link.blur();
+
+            });
+
+        });
+
+
+        // =============================================
+        // SIDEBAR CLICK
+        // =============================================
+
+        teaLinks.forEach(link => {
+
+            link.addEventListener("click", () => {
+
+                const series = link.dataset.series;
+
+                if (detailMode) {
+
+                    showProducts(series);
+
+                } else {
+
+                    jumpToSeries(series);
+
+                }
+
+            });
+
+        });
+
+
+        // =============================================
+        // SCROLL REVEAL ANIMATION
+        // =============================================
+
+        const revealObserver = new IntersectionObserver(
+
+            entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add(
+                            "revealed"
+                        );
+
+                        revealObserver.unobserve(
+                            entry.target
+                        );
+
+                    }
+
+                });
+
+            },
+
+            {
+
+                threshold: 0.08
+
+            }
+
+        );
+
+
+        seriesCards.forEach(card => {
+
+            revealObserver.observe(card);
+
+        });
+
+
+        // =============================================
+        // SHOW PRODUCT DETAILS
+        // =============================================
+
+        function showProducts(series, updateURL = true) {
+
+            if (!products[series]) return;
+
+            clearTimeout(scrollTimer);
+
+            scrollTarget = null;
+
+            detailMode = true;
+
+            setActiveSeries(series);
+
+            categoryView.hidden = true;
+
+            productView.hidden = false;
+
+            backButton.hidden = false;
+
+            menuSection.classList.add("detail-mode");
+
+
+            // GENERATE PRODUCT CARDS
+
+            productList.innerHTML = products[series]
+
+                .map(product => `
+
+                    <article class="product-card">
+
+                        <div class="product-image">
+
+                            <img src="${product.image}"
+                                 alt="${product.name}">
+
+                        </div>
+
+                        <div class="product-information">
+
+                            <h3>${product.name}</h3>
+
+                            ${product.chinese
+                                ? `<h4>${product.chinese}</h4>`
+                                : ""}
+
+                            <p>${product.description}</p>
+
+                        </div>
+
+                    </article>
+
+                `).join("");
+
+
+            // APPLY ANIMATION
+
+            document.querySelectorAll(".product-card")
+
+                .forEach(card => {
+
+                    revealObserver.observe(card);
+
+                });
+
+
+            // UPDATE WEBSITE URL
+
+            if (updateURL) {
+
+                const url =
+                    new URL(window.location.href);
+
+                url.searchParams.set(
+                    "series",
+                    series
+                );
+
+                url.hash = "";
+
+                if (url.href !== window.location.href) {
+
+                    history.pushState({}, "", url);
+
+                }
+
+            }
+
+
+            // SCROLL TO PRODUCT SECTION
+
+            requestAnimationFrame(() => {
+
+                smoothScroll(menuSection);
+
+            });
+
+        }
+
+
+        // =============================================
+        // BACK TO CATEGORIES
+        // =============================================
+
+        function showCategories(updateURL = true) {
+
+            jumpToSeries(
+                currentSeries,
+                updateURL
+            );
+
+        }
+
+
+        // =============================================
+        // SCROLL EFFECT
+        // =============================================
+
+        function handleScroll() {
+
+
+            // CHANGE NAVIGATION BACKGROUND
+
+            navbar.classList.toggle(
+
+                "scrolled",
+
+                window.scrollY > 50
+
+            );
+
+
+            // SHOW BACK TO TOP BUTTON
+
+            backToTop.classList.toggle(
+
+                "visible",
+
+                window.scrollY > 300
+
+            );
+
+
+            // UPDATE ACTIVE SIDEBAR
+
+            if (!detailMode && !scrollTarget) {
+
+                const activationLine = Math.max(
+
+                    window.innerHeight * 0.4,
+
+                    navbar.offsetHeight + 50
+
+                );
+
+                let activeSeries = "milk-tea";
+
+
+                seriesCards.forEach(card => {
+
+                    const cardTop =
+                        card.getBoundingClientRect().top;
+
+                    if (cardTop <= activationLine) {
+
+                        activeSeries = card.id;
+
+                    }
+
+                });
+
+
+                // SELECT LAST CATEGORY AT PAGE BOTTOM
+
+                if (
+
+                    window.scrollY + window.innerHeight >=
+                    document.documentElement.scrollHeight - 5
+
+                ) {
+
+                    activeSeries =
+                        seriesCards[seriesCards.length - 1].id;
+
+                }
+
+                setActiveSeries(activeSeries);
+
+            }
+
+        }
+
+
+        window.addEventListener(
+
+            "scroll",
+
+            handleScroll,
+
+            {
+
+                passive: true
+
+            }
+
+        );
+
+
+        // =============================================
+        // CANCEL SCROLL LOCK
+        // =============================================
+
+        function cancelScrollLock() {
+
+            clearTimeout(scrollTimer);
+
+            scrollTarget = null;
+
+        }
+
+
+        window.addEventListener(
+
+            "wheel",
+
+            cancelScrollLock,
+
+            {
+
+                passive: true
+
+            }
+
+        );
+
+
+        window.addEventListener(
+
+            "touchstart",
+
+            cancelScrollLock,
+
+            {
+
+                passive: true
+
+            }
+
+        );
+
+
+        window.addEventListener("keydown", event => {
+
+            if ([
+
+                "ArrowUp",
+                "ArrowDown",
+                "PageUp",
+                "PageDown",
+                "Home",
+                "End",
+                " "
+
+            ].includes(event.key)) {
+
+                cancelScrollLock();
+
+            }
+
+        });
+
+
+        // =============================================
+        // BACK TO TOP BUTTON
+        // =============================================
+
+        backToTop.addEventListener("click", () => {
+
+            cancelScrollLock();
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: reducedMotion.matches
+                    ? "instant"
+                    : "smooth"
+
+            });
+
+        });
+
+
+        // =============================================
+        // BROWSER BACK BUTTON
+        // =============================================
+
+        function restorePageFromURL() {
+
+            const series = new URLSearchParams(
+
+                window.location.search
+
+            ).get("series");
+
+            const hashSeries =
+                window.location.hash.substring(1);
+
+
+            if (series && products[series]) {
+
+                showProducts(series, false);
+
+            } else if (
+                hashSeries && products[hashSeries]
+            ) {
+
+                jumpToSeries(hashSeries, false);
+
+            } else {
+
+                cancelScrollLock();
+
+                detailMode = false;
+
+                categoryView.hidden = false;
+
+                productView.hidden = true;
+
+                backButton.hidden = true;
+
+                menuSection.classList.remove(
+                    "detail-mode"
+                );
+
+                setActiveSeries("milk-tea");
+
+                window.scrollTo({
+
+                    top: 0,
+
+                    behavior: "instant"
+
+                });
+
+            }
+
+        }
+
+
+        window.addEventListener(
+
+            "popstate",
+
+            restorePageFromURL
+
+        );
+
+
+        // =============================================
+        // INITIAL PAGE LOAD
+        // =============================================
+
+        window.addEventListener("load", () => {
+
+            const selectedSeries = new URLSearchParams(
+
+                window.location.search
+
+            ).get("series");
+
+            const hashSeries =
+                window.location.hash.substring(1);
+
+
+            if (
+                selectedSeries && products[selectedSeries]
+            ) {
+
+                showProducts(selectedSeries, false);
+
+            } else if (
+                hashSeries && products[hashSeries]
+            ) {
+
+                jumpToSeries(hashSeries, false);
+
+            }
+
+            handleScroll();
+
+        });
+
+
+        handleScroll();
+
+    </script>
+
+</body>
+
+</html>
