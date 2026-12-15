@@ -1,0 +1,777 @@
+
+/* =============================================
+   CHAGEE MALAYSIA
+   GET IN TOUCH PAGE STYLESHEET
+
+   Author : Universiti Teknologi MARA (UiTM) Johor
+   Created : 10 December 2026
+   Updated : December 2026
+
+   Shared navigation and footer use index.css.
+============================================= */
+
+
+/* =============================================
+   1. ROOT VARIABLES
+============================================= */
+
+:root {
+
+    --contact-navy: #082440;
+    --contact-white: #ffffff;
+    --contact-text: #666666;
+
+}
+
+
+/* =============================================
+   2. MAIN CONTAINER
+============================================= */
+
+.contact-main {
+
+    display: block;
+
+    width: 100%;
+
+    margin: 0;
+    padding: 0;
+
+}
+
+
+/* =============================================
+   3. CONTACT HERO BANNER
+============================================= */
+
+.contact-hero {
+
+    position: relative;
+
+    width: 100%;
+    height: 44.5vw;
+
+    min-height: 480px;
+    max-height: 850px;
+
+    background-color: #29211c;
+
+    overflow: hidden;
+
+}
+
+
+/* BANNER IMAGE */
+
+.contact-banner {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    display: block;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+}
+
+
+/* HERO TITLE CONTAINER */
+
+.contact-hero-title {
+
+    position: absolute;
+
+    left: 8.5%;
+    bottom: 9%;
+
+    z-index: 2;
+
+}
+
+
+/* CONTACT US TITLE */
+
+.contact-hero-title h1 {
+
+    margin: 0;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(38px, 3.8vw, 72px);
+
+    font-weight: 700;
+
+    line-height: 1.15;
+
+    letter-spacing: 3px;
+
+    color: var(--contact-white);
+
+}
+
+
+/* =============================================
+   4. PAGE LOAD ANIMATION
+============================================= */
+
+@media (prefers-reduced-motion: no-preference) {
+
+    .contact-banner {
+
+        animation: contactFadeIn 1.2s ease both;
+
+    }
+
+    .contact-hero-title {
+
+        animation: contactSlideUp 1s ease 0.2s both;
+
+    }
+
+    .faq-container {
+
+        animation: contactSlideUp 1s ease 0.35s both;
+
+    }
+
+}
+
+
+/* FADE IN ANIMATION */
+
+@keyframes contactFadeIn {
+
+    from {
+
+        opacity: 0;
+
+    }
+
+    to {
+
+        opacity: 1;
+
+    }
+
+}
+
+
+/* SLIDE UP ANIMATION */
+
+@keyframes contactSlideUp {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(25px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =============================================
+   5. FREQUENTLY ASKED QUESTIONS
+============================================= */
+
+.faq-section {
+
+    width: 100%;
+
+    padding: 100px 0 110px;
+
+    background-color: var(--contact-white);
+
+}
+
+
+.faq-container {
+
+    width: 78%;
+
+    max-width: 1100px;
+
+    margin: 0 auto;
+
+}
+
+
+/* =============================================
+   6. FAQ HEADING
+============================================= */
+
+.faq-heading {
+
+    text-align: center;
+
+    margin-bottom: 65px;
+
+}
+
+
+.faq-subtitle {
+
+    color: #a18b5c;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    letter-spacing: 3px;
+
+    margin-bottom: 15px;
+
+}
+
+
+.faq-heading h2 {
+
+    color: var(--contact-navy);
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: clamp(28px, 3vw, 42px);
+
+    font-weight: 700;
+
+    margin: 0 0 20px;
+
+    letter-spacing: 1px;
+
+}
+
+
+.faq-intro {
+
+    color: #777777;
+
+    font-size: 17px;
+
+    line-height: 1.7;
+
+    margin: 0;
+
+}
+
+
+/* =============================================
+   7. FAQ LIST
+============================================= */
+
+.faq-list {
+
+    width: 100%;
+
+    border-top: 1px solid #dddddd;
+
+}
+
+
+.faq-item {
+
+    border-bottom: 1px solid #dddddd;
+
+    background-color: #ffffff;
+
+}
+
+
+/* =============================================
+   8. FAQ QUESTION
+============================================= */
+
+.faq-item summary {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+
+    padding: 28px 15px;
+
+    cursor: pointer;
+
+    list-style: none;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+.faq-item summary::-webkit-details-marker {
+
+    display: none;
+
+}
+
+
+.faq-item summary:hover {
+
+    background-color: #f8f7f2;
+
+}
+
+
+/* QUESTION NUMBER */
+
+.faq-item summary span {
+
+    color: #b49b68;
+
+    font-size: 15px;
+
+    font-weight: 700;
+
+    min-width: 25px;
+
+}
+
+
+/* QUESTION TEXT */
+
+.faq-item summary h3 {
+
+    flex: 1;
+
+    color: var(--contact-navy);
+
+    font-size: 18px;
+
+    font-weight: 600;
+
+    line-height: 1.5;
+
+    margin: 0;
+
+}
+
+
+/* =============================================
+   9. PLUS AND MINUS ICON
+============================================= */
+
+.faq-icon {
+
+    position: relative;
+
+    width: 22px;
+    height: 22px;
+
+    flex-shrink: 0;
+
+}
+
+
+.faq-icon::before,
+.faq-icon::after {
+
+    content: "";
+
+    position: absolute;
+
+    background-color: var(--contact-navy);
+
+    transition: transform 0.3s ease;
+
+}
+
+
+/* HORIZONTAL LINE */
+
+.faq-icon::before {
+
+    width: 16px;
+    height: 2px;
+
+    top: 10px;
+    left: 3px;
+
+}
+
+
+/* VERTICAL LINE */
+
+.faq-icon::after {
+
+    width: 2px;
+    height: 16px;
+
+    top: 3px;
+    left: 10px;
+
+}
+
+
+/* OPEN QUESTION */
+
+.faq-item[open] summary {
+
+    background-color: #f8f7f2;
+
+}
+
+
+/* CHANGE PLUS TO MINUS */
+
+.faq-item[open] .faq-icon::after {
+
+    transform: rotate(90deg);
+
+}
+
+
+/* =============================================
+   10. FAQ ANSWER
+============================================= */
+
+.faq-answer {
+
+    padding: 5px 60px 30px 65px;
+
+    animation: faqReveal 0.3s ease;
+
+}
+
+
+.faq-answer p {
+
+    color: var(--contact-text);
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin: 0 0 15px;
+
+}
+
+
+.faq-answer p:last-child {
+
+    margin-bottom: 0;
+
+}
+
+
+/* ANSWER ANIMATION */
+
+@keyframes faqReveal {
+
+    from {
+
+        opacity: 0;
+
+        transform: translateY(-8px);
+
+    }
+
+    to {
+
+        opacity: 1;
+
+        transform: translateY(0);
+
+    }
+
+}
+
+
+/* =============================================
+   11. CUSTOMER CARE SECTION
+============================================= */
+
+.faq-contact {
+
+    text-align: center;
+
+    margin-top: 65px;
+
+}
+
+
+.faq-contact p {
+
+    color: var(--contact-text);
+
+    font-size: 16px;
+
+    margin-bottom: 18px;
+
+}
+
+
+.faq-contact a {
+
+    display: inline-block;
+
+    padding: 14px 30px;
+
+    color: #ffffff;
+
+    background-color: var(--contact-navy);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    letter-spacing: 0.5px;
+
+    transition: background-color 0.3s ease;
+
+}
+
+
+.faq-contact a:hover {
+
+    background-color: #a18b5c;
+
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.faq-item summary:focus-visible,
+.faq-contact a:focus-visible {
+
+    outline: 2px solid #a18b5c;
+
+    outline-offset: 4px;
+
+}
+
+
+/* =============================================
+   12. LAPTOP RESPONSIVE
+============================================= */
+
+@media screen and (max-width: 1200px) {
+
+    .contact-hero {
+
+        min-height: 420px;
+
+    }
+
+    .faq-section {
+
+        padding: 90px 0 50px;
+
+    }
+
+}
+
+
+/* =============================================
+   13. TABLET RESPONSIVE
+============================================= */
+
+@media screen and (max-width: 992px) {
+
+    .contact-hero {
+
+        height: 48vw;
+
+        min-height: 360px;
+
+    }
+
+    .contact-hero-title {
+
+        left: 6%;
+
+        bottom: 8%;
+
+    }
+
+    .contact-hero-title h1 {
+
+        font-size: 42px;
+
+        letter-spacing: 2px;
+
+    }
+
+    .faq-container {
+
+        width: 88%;
+
+    }
+
+    .faq-section {
+
+        padding: 80px 0;
+
+    }
+
+}
+
+
+/* =============================================
+   14. MOBILE RESPONSIVE
+============================================= */
+
+@media screen and (max-width: 768px) {
+
+    .contact-hero {
+
+        height: 55vw;
+
+        min-height: 300px;
+
+        max-height: 480px;
+
+    }
+
+    .contact-hero-title h1 {
+
+        font-size: 36px;
+
+    }
+
+    .faq-section {
+
+        padding: 60px 0 40px;
+
+    }
+
+    .faq-container {
+
+        width: 90%;
+
+    }
+
+    .faq-heading {
+
+        margin-bottom: 40px;
+
+    }
+
+    .faq-heading h2 {
+
+        font-size: 30px;
+
+    }
+
+    .faq-intro {
+
+        font-size: 16px;
+
+    }
+
+    .faq-item summary {
+
+        gap: 12px;
+
+        padding: 22px 8px;
+
+    }
+
+    .faq-item summary h3 {
+
+        font-size: 15px;
+
+    }
+
+    .faq-answer {
+
+        padding: 5px 15px 25px 45px;
+
+    }
+
+    .faq-answer p {
+
+        font-size: 14px;
+
+    }
+
+    .faq-contact {
+
+        margin-top: 45px;
+
+    }
+
+}
+
+
+/* =============================================
+   15. SMALL MOBILE RESPONSIVE
+============================================= */
+
+@media screen and (max-width: 480px) {
+
+    .contact-hero {
+
+        height: 65vw;
+
+        min-height: 270px;
+
+    }
+
+    .contact-hero-title {
+
+        bottom: 7%;
+
+    }
+
+    .contact-hero-title h1 {
+
+        font-size: 28px;
+
+        letter-spacing: 1.5px;
+
+    }
+
+    .faq-section {
+
+        padding: 45px 0 55px;
+
+    }
+
+    .faq-heading h2 {
+
+        font-size: 26px;
+
+    }
+
+    .faq-intro {
+
+        font-size: 15px;
+
+    }
+
+    .faq-item summary h3 {
+
+        font-size: 14px;
+
+    }
+
+    .faq-answer {
+
+        padding-left: 40px;
+
+    }
+
+}
+
+
+/* =============================================
+   END OF GET IN TOUCH.CSS
+============================================= */
